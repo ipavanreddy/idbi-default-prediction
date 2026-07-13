@@ -1,0 +1,86 @@
+[
+  {
+    "id": "eclgs",
+    "name": "Emergency Credit Line Guarantee (ECLGS-style)",
+    "agency": "NCGTC / MoF",
+    "type": "Liquidity",
+    "description": "Additional collateral-free working-capital line, 100% guaranteed, to bridge a temporary liquidity gap and avoid an EMI slip.",
+    "benefitLine": "Up to 30% of outstanding as an add-on WC line",
+    "eligibility": [
+      "Running account in good standing 12m ago",
+      "Outstanding within limit"
+    ]
+  },
+  {
+    "id": "cgtmse",
+    "name": "Credit Guarantee Fund (CGTMSE-style)",
+    "agency": "CGTMSE / SIDBI",
+    "type": "Guarantee",
+    "description": "Collateral-free guarantee cover on the credit facility, reducing the need to liquidate assets under stress \u2014 protects thin-vintage borrowers.",
+    "benefitLine": "Guarantee cover up to \u20b95 Cr, collateral-free",
+    "eligibility": [
+      "Micro/Small enterprise",
+      "Vintage < 60 months benefits most"
+    ]
+  },
+  {
+    "id": "mudra",
+    "name": "MUDRA / PMMY (Kishore-Tarun)",
+    "agency": "MUDRA / SIDBI",
+    "type": "Refinance",
+    "description": "Refinance for micro units to restructure short-term dues into a manageable tenor; useful for smaller exposures under turnover stress.",
+    "benefitLine": "Refinance up to \u20b910 L (Tarun) at concessional terms",
+    "eligibility": [
+      "Micro unit",
+      "Exposure \u2264 \u20b91 Cr"
+    ]
+  },
+  {
+    "id": "interest_subvention",
+    "name": "MSME Interest Subvention",
+    "agency": "MoMSME",
+    "type": "Subsidy",
+    "description": "2% interest subvention on fresh/incremental credit \u2014 directly eases the EMI burden where a high ROI is the main stressor.",
+    "benefitLine": "2% p.a. interest relief on eligible credit",
+    "eligibility": [
+      "Udyam-registered",
+      "GST-compliant"
+    ]
+  },
+  {
+    "id": "cgssd",
+    "name": "Distressed Asset Support (CGSSD-style)",
+    "agency": "MoMSME",
+    "type": "Equity/Support",
+    "description": "Sub-debt support for promoters of stressed but viable units, injecting equity-like funds to stabilise operations before the account turns NPA.",
+    "benefitLine": "Promoter sub-debt up to 15% of stake / \u20b975 L",
+    "eligibility": [
+      "Account standard or SMA, viable",
+      "Promoter contribution"
+    ]
+  },
+  {
+    "id": "restructure",
+    "name": "RBI MSME Restructuring Framework",
+    "agency": "Bank (RBI framework)",
+    "type": "Restructure",
+    "description": "One-time restructuring of the facility \u2014 tenor extension / moratorium \u2014 keeping the account standard while cashflows recover.",
+    "benefitLine": "Tenor extension up to 24m, standard asset classification retained",
+    "eligibility": [
+      "Viable business",
+      "Stress from identifiable, temporary cause"
+    ]
+  },
+  {
+    "id": "tReDS",
+    "name": "TReDS Receivables Discounting",
+    "agency": "RXIL / TReDS",
+    "type": "Liquidity",
+    "description": "Discount pending invoices on a TReDS platform to unlock working capital tied up in receivables \u2014 fixes inflow-timing stress without new debt.",
+    "benefitLine": "Unlock 80-90% of approved invoice value in 24-48h",
+    "eligibility": [
+      "B2B receivables from rated buyers",
+      "Onboarded on TReDS"
+    ]
+  }
+]

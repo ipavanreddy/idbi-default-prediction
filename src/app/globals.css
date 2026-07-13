@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Guardian AI design tokens — single source of truth.
+  Mirrors apps/default-predict/design-system.json.
+  Components consume these via Tailwind token names (bg-surface, text-risk-stress, …).
+  NEVER hardcode hex in a component.
+*/
+:root {
+  /* base palette */
+  --color-primary: #00a651;
+  --color-primary-hover: #00bc5c;
+  --color-primary-foreground: #04140b;
+  --color-background: #0a0f1c;
+  --color-surface: #131b2e;
+  --color-surface-hover: #1b2540;
+  --color-border: #24304a;
+  --color-text-primary: #e6edf7;
+  --color-text-muted: #93a0b5;
+
+  /* semantic */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  /* risk scale — the vitals gradient (healthy -> severe) */
+  --risk-healthy: #10b981;
+  --risk-stable: #84cc16;
+  --risk-watch: #f59e0b;
+  --risk-elevated: #f97316;
+  --risk-stress: #ef4444;
+  --risk-severe: #dc2626;
+
+  /* radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 0 1px rgba(0, 166, 81, 0.35), 0 0 24px rgba(0, 166, 81, 0.15);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    color-scheme: dark;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+  }
+  /* tabular figures everywhere numbers live */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-family: var(--font-mono), ui-monospace, monospace;
+  }
+}
+
+@layer utilities {
+  /* faint grid texture for the console backdrop */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgba(36, 48, 74, 0.25) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(36, 48, 74, 0.25) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: var(--color-border);
+    border-radius: 9999px;
+  }
+}

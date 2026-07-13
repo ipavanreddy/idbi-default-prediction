@@ -1,0 +1,78 @@
+{
+  "generatedOn": "2026-07-13",
+  "accountsShown": 260,
+  "modelTrainedOn": 10000,
+  "totalExposure": 922464089,
+  "atRiskExposure": 193686716,
+  "watchlistCount": 43,
+  "stressCount": 43,
+  "preventableCount": 46,
+  "avgPreventionLeadMonths": 8.6,
+  "preventableExposure": 218865999,
+  "avgHealthScore": 79.9,
+  "medianLeadTimeMonths": 9.0,
+  "guardianRecall": 0.7593,
+  "auc": 0.8618,
+  "sectorBreakdown": [
+    {
+      "sector": "Hospitality",
+      "count": 22,
+      "avgPd": 0.2573,
+      "watch": 5
+    },
+    {
+      "sector": "Auto Components",
+      "count": 25,
+      "avgPd": 0.2506,
+      "watch": 6
+    },
+    {
+      "sector": "Construction Materials",
+      "count": 26,
+      "avgPd": 0.2409,
+      "watch": 6
+    },
+    {
+      "sector": "Engineering Goods",
+      "count": 32,
+      "avgPd": 0.2148,
+      "watch": 6
+    },
+    {
+      "sector": "Agri Processing",
+      "count": 36,
+      "avgPd": 0.1979,
+      "watch": 6
+    },
+    {
+      "sector": "Textiles",
+      "count": 26,
+      "avgPd": 0.1745,
+      "watch": 4
+    },
+    {
+      "sector": "Logistics",
+      "count": 26,
+      "avgPd": 0.1591,
+      "watch": 4
+    },
+    {
+      "sector": "Electronics Trading",
+      "count": 19,
+      "avgPd": 0.141,
+      "watch": 2
+    },
+    {
+      "sector": "Pharma & Chemicals",
+      "count": 17,
+      "avgPd": 0.127,
+      "watch": 2
+    },
+    {
+      "sector": "Food Processing",
+      "count": 31,
+      "avgPd": 0.077,
+      "watch": 2
+    }
+  ]
+}

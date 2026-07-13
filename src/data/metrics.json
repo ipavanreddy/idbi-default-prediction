@@ -1,0 +1,646 @@
+{
+  "model": {
+    "algorithm": "XGBoost (gradient-boosted trees)",
+    "horizonMonths": 12,
+    "observedAtMonth": 12,
+    "nTrain": 8000,
+    "nTest": 2000,
+    "nFeatures": 18,
+    "portfolioDefaultRate": 0.0538,
+    "operatingThreshold": 0.2333
+  },
+  "headline": {
+    "auc": 0.8618,
+    "prAuc": 0.7828,
+    "recallAtPrecisionBands": [
+      {
+        "precision": 0.5,
+        "recall": 0.7593,
+        "threshold": 0.1439
+      },
+      {
+        "precision": 0.6,
+        "recall": 0.7593,
+        "threshold": 0.1835
+      },
+      {
+        "precision": 0.7,
+        "recall": 0.7593,
+        "threshold": 0.2333
+      },
+      {
+        "precision": 0.8,
+        "recall": 0.7593,
+        "threshold": 0.2999
+      }
+    ],
+    "medianLeadTimeMonths": 9.0,
+    "capturedInTopDecile": 0.7593,
+    "guardianRecall": 0.7593,
+    "guardianPrecision": 0.7009
+  },
+  "roc": [
+    {
+      "fpr": 0.0,
+      "tpr": 0.0
+    },
+    {
+      "fpr": 0.0,
+      "tpr": 0.0093
+    },
+    {
+      "fpr": 0.0,
+      "tpr": 0.75
+    },
+    {
+      "fpr": 0.0037,
+      "tpr": 0.75
+    },
+    {
+      "fpr": 0.1453,
+      "tpr": 0.7593
+    },
+    {
+      "fpr": 0.1453,
+      "tpr": 0.7685
+    },
+    {
+      "fpr": 0.1734,
+      "tpr": 0.7685
+    },
+    {
+      "fpr": 0.1823,
+      "tpr": 0.7778
+    },
+    {
+      "fpr": 0.1823,
+      "tpr": 0.787
+    },
+    {
+      "fpr": 0.1876,
+      "tpr": 0.787
+    },
+    {
+      "fpr": 0.1961,
+      "tpr": 0.7963
+    },
+    {
+      "fpr": 0.1961,
+      "tpr": 0.8056
+    },
+    {
+      "fpr": 0.3996,
+      "tpr": 0.8056
+    },
+    {
+      "fpr": 0.4096,
+      "tpr": 0.8148
+    },
+    {
+      "fpr": 0.4096,
+      "tpr": 0.8241
+    },
+    {
+      "fpr": 0.4202,
+      "tpr": 0.8241
+    },
+    {
+      "fpr": 0.4662,
+      "tpr": 0.8333
+    },
+    {
+      "fpr": 0.4662,
+      "tpr": 0.8426
+    },
+    {
+      "fpr": 0.472,
+      "tpr": 0.8426
+    },
+    {
+      "fpr": 0.5259,
+      "tpr": 0.8519
+    },
+    {
+      "fpr": 0.5259,
+      "tpr": 0.8611
+    },
+    {
+      "fpr": 0.5338,
+      "tpr": 0.8611
+    },
+    {
+      "fpr": 0.5407,
+      "tpr": 0.8704
+    },
+    {
+      "fpr": 0.5407,
+      "tpr": 0.8796
+    },
+    {
+      "fpr": 0.5719,
+      "tpr": 0.8796
+    },
+    {
+      "fpr": 0.6163,
+      "tpr": 0.8889
+    },
+    {
+      "fpr": 0.6163,
+      "tpr": 0.8981
+    },
+    {
+      "fpr": 0.6617,
+      "tpr": 0.8981
+    },
+    {
+      "fpr": 0.6993,
+      "tpr": 0.9074
+    },
+    {
+      "fpr": 0.6993,
+      "tpr": 0.9167
+    },
+    {
+      "fpr": 0.7156,
+      "tpr": 0.9167
+    },
+    {
+      "fpr": 0.7791,
+      "tpr": 0.9259
+    },
+    {
+      "fpr": 0.7791,
+      "tpr": 0.9352
+    },
+    {
+      "fpr": 0.7896,
+      "tpr": 0.9352
+    },
+    {
+      "fpr": 0.8087,
+      "tpr": 0.9444
+    },
+    {
+      "fpr": 0.8087,
+      "tpr": 0.9537
+    },
+    {
+      "fpr": 0.8747,
+      "tpr": 0.9537
+    },
+    {
+      "fpr": 0.8811,
+      "tpr": 0.963
+    },
+    {
+      "fpr": 0.8811,
+      "tpr": 0.9722
+    },
+    {
+      "fpr": 0.9112,
+      "tpr": 0.9722
+    },
+    {
+      "fpr": 0.9746,
+      "tpr": 0.9815
+    },
+    {
+      "fpr": 0.9746,
+      "tpr": 0.9907
+    },
+    {
+      "fpr": 0.9847,
+      "tpr": 0.9907
+    },
+    {
+      "fpr": 1.0,
+      "tpr": 1.0
+    }
+  ],
+  "pr": [
+    {
+      "recall": 0.0,
+      "precision": 1.0
+    },
+    {
+      "recall": 0.4259,
+      "precision": 1.0
+    },
+    {
+      "recall": 0.7593,
+      "precision": 0.8817
+    },
+    {
+      "recall": 0.7593,
+      "precision": 0.5899
+    },
+    {
+      "recall": 0.7593,
+      "precision": 0.4409
+    },
+    {
+      "recall": 0.7593,
+      "precision": 0.3534
+    },
+    {
+      "recall": 0.7593,
+      "precision": 0.2939
+    },
+    {
+      "recall": 0.7593,
+      "precision": 0.2523
+    },
+    {
+      "recall": 0.7685,
+      "precision": 0.2231
+    },
+    {
+      "recall": 0.7778,
+      "precision": 0.201
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.1871
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.1703
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.1559
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.144
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.1336
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.1248
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.1169
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.1101
+    },
+    {
+      "recall": 0.8056,
+      "precision": 0.1039
+    },
+    {
+      "recall": 0.8241,
+      "precision": 0.1008
+    },
+    {
+      "recall": 0.8333,
+      "precision": 0.0968
+    },
+    {
+      "recall": 0.8426,
+      "precision": 0.0932
+    },
+    {
+      "recall": 0.8519,
+      "precision": 0.0899
+    },
+    {
+      "recall": 0.8519,
+      "precision": 0.0861
+    },
+    {
+      "recall": 0.8704,
+      "precision": 0.0842
+    },
+    {
+      "recall": 0.8796,
+      "precision": 0.0818
+    },
+    {
+      "recall": 0.8889,
+      "precision": 0.0794
+    },
+    {
+      "recall": 0.8889,
+      "precision": 0.0765
+    },
+    {
+      "recall": 0.8981,
+      "precision": 0.0745
+    },
+    {
+      "recall": 0.8981,
+      "precision": 0.072
+    },
+    {
+      "recall": 0.9074,
+      "precision": 0.0703
+    },
+    {
+      "recall": 0.9167,
+      "precision": 0.0687
+    },
+    {
+      "recall": 0.9259,
+      "precision": 0.0672
+    },
+    {
+      "recall": 0.9259,
+      "precision": 0.0652
+    },
+    {
+      "recall": 0.9352,
+      "precision": 0.0639
+    },
+    {
+      "recall": 0.9444,
+      "precision": 0.0627
+    },
+    {
+      "recall": 0.9537,
+      "precision": 0.0615
+    },
+    {
+      "recall": 0.9537,
+      "precision": 0.0599
+    },
+    {
+      "recall": 0.963,
+      "precision": 0.0589
+    },
+    {
+      "recall": 0.9722,
+      "precision": 0.0579
+    },
+    {
+      "recall": 0.9815,
+      "precision": 0.057
+    },
+    {
+      "recall": 0.9815,
+      "precision": 0.0556
+    },
+    {
+      "recall": 0.9907,
+      "precision": 0.0548
+    },
+    {
+      "recall": 1.0,
+      "precision": 0.054
+    }
+  ],
+  "calibration": [
+    {
+      "meanPredicted": 0.0015,
+      "observed": 0.015,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0036,
+      "observed": 0.015,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0061,
+      "observed": 0.02,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0093,
+      "observed": 0.01,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0135,
+      "observed": 0.02,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0198,
+      "observed": 0.025,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0287,
+      "observed": 0.0,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0436,
+      "observed": 0.02,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0757,
+      "observed": 0.005,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.5294,
+      "observed": 0.41,
+      "count": 200
+    }
+  ],
+  "leadTimeDistribution": [
+    {
+      "leadMonths": 0,
+      "count": 0
+    },
+    {
+      "leadMonths": 1,
+      "count": 4
+    },
+    {
+      "leadMonths": 2,
+      "count": 3
+    },
+    {
+      "leadMonths": 3,
+      "count": 1
+    },
+    {
+      "leadMonths": 4,
+      "count": 6
+    },
+    {
+      "leadMonths": 5,
+      "count": 6
+    },
+    {
+      "leadMonths": 6,
+      "count": 11
+    },
+    {
+      "leadMonths": 7,
+      "count": 8
+    },
+    {
+      "leadMonths": 8,
+      "count": 9
+    },
+    {
+      "leadMonths": 9,
+      "count": 10
+    },
+    {
+      "leadMonths": 10,
+      "count": 9
+    },
+    {
+      "leadMonths": 11,
+      "count": 14
+    },
+    {
+      "leadMonths": 12,
+      "count": 5
+    },
+    {
+      "leadMonths": 13,
+      "count": 4
+    },
+    {
+      "leadMonths": 14,
+      "count": 4
+    },
+    {
+      "leadMonths": 15,
+      "count": 7
+    },
+    {
+      "leadMonths": 16,
+      "count": 3
+    },
+    {
+      "leadMonths": 17,
+      "count": 1
+    }
+  ],
+  "confusion": {
+    "tp": 82,
+    "fp": 35,
+    "tn": 1857,
+    "fn": 26
+  },
+  "featureImportance": [
+    {
+      "feature": "gst_change_12m",
+      "label": "GST turnover change (12m)",
+      "importance": 0.2938
+    },
+    {
+      "feature": "cash_withdrawal_trend",
+      "label": "Cash-withdrawal trend",
+      "importance": 0.204
+    },
+    {
+      "feature": "gst_trend_6m",
+      "label": "GST turnover trend (6m)",
+      "importance": 0.0609
+    },
+    {
+      "feature": "emiday_balance_trend",
+      "label": "EMI-date balance trend",
+      "importance": 0.0439
+    },
+    {
+      "feature": "util_trend_6m",
+      "label": "Utilisation creep (6m)",
+      "importance": 0.0404
+    },
+    {
+      "feature": "inflow_trend_6m",
+      "label": "Credit-inflow trend",
+      "importance": 0.0366
+    },
+    {
+      "feature": "sector_risk",
+      "label": "Sector risk",
+      "importance": 0.0348
+    },
+    {
+      "feature": "vintage_months",
+      "label": "Business vintage",
+      "importance": 0.0327
+    },
+    {
+      "feature": "roi",
+      "label": "Interest burden (ROI)",
+      "importance": 0.0314
+    },
+    {
+      "feature": "emiday_balance",
+      "label": "Balance cushion on EMI date",
+      "importance": 0.0307
+    },
+    {
+      "feature": "util_current",
+      "label": "Limit utilisation level",
+      "importance": 0.0302
+    },
+    {
+      "feature": "cash_withdrawal_ratio",
+      "label": "Cash-withdrawal ratio",
+      "importance": 0.0299
+    },
+    {
+      "feature": "employees",
+      "label": "Workforce size",
+      "importance": 0.0286
+    },
+    {
+      "feature": "sentiment_current",
+      "label": "Sector/news sentiment",
+      "importance": 0.0271
+    },
+    {
+      "feature": "sentiment_min_6m",
+      "label": "Worst sentiment (6m)",
+      "importance": 0.0256
+    },
+    {
+      "feature": "log_sanction",
+      "label": "Exposure size",
+      "importance": 0.0255
+    },
+    {
+      "feature": "bounced_mandates_6m",
+      "label": "Bounced mandates (6m)",
+      "importance": 0.0238
+    },
+    {
+      "feature": "max_dpd_first12",
+      "label": "Early delinquency (DPD)",
+      "importance": 0.0
+    }
+  ],
+  "comparison": {
+    "guardian": {
+      "name": "Guardian AI (behavioural + XGBoost)",
+      "auc": 0.8618,
+      "recall": 0.7593,
+      "accuracy": 0.9695,
+      "leadTimeMonths": 9.0
+    },
+    "baseline": {
+      "name": "Traditional scorecard (static data only)",
+      "auc": 0.5624,
+      "recall": 0.0556,
+      "accuracy": 0.898,
+      "leadTimeMonths": 3
+    },
+    "naive": {
+      "name": "Naive 'predict no default'",
+      "auc": 0.5,
+      "recall": 0.0,
+      "accuracy": 0.946,
+      "leadTimeMonths": 0,
+      "note": "The 16-22% 'accuracy' trap in reverse: this useless model scores 94.6% accuracy yet catches zero defaults. Why we report AUC/recall/lead-time."
+    }
+  }
+}
