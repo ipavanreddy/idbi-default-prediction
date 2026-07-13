@@ -1,0 +1,13 @@
+# Netlify build config for the Next.js 14 App Router app (server components +
+# dynamic routes). The official Next runtime plugin wires up SSR functions and
+# routing; Netlify auto-installs the plugin listed here.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
