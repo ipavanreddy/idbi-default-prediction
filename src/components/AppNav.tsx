@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Activity, LayoutDashboard, Table2, Gauge, ClipboardList } from "lucide-react";
+import { LayoutDashboard, Table2, Gauge, ClipboardList } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const NAV = [
@@ -17,12 +18,12 @@ export function AppNav() {
   return (
     <aside className="sticky top-0 flex h-screen w-60 shrink-0 flex-col border-r border-border bg-surface">
       <div className="flex items-center gap-2.5 px-5 py-5">
-        <div className="flex h-9 w-9 items-center justify-center rounded-md bg-primary/15 text-primary shadow-glow">
-          <Activity className="h-5 w-5" strokeWidth={2.5} />
+        <div className="flex h-9 w-9 items-center justify-center rounded-full bg-white p-1.5 shadow-glow">
+          <Image src="/idbi-emblem-sq.png" alt="IDBI Bank" width={28} height={28} className="h-full w-full object-contain" />
         </div>
         <div>
           <div className="text-sm font-semibold tracking-tight text-text-primary">Guardian AI</div>
-          <div className="text-[10px] uppercase tracking-wider text-text-muted">Default Prevention</div>
+          <div className="text-[10px] uppercase tracking-wider text-text-muted">IDBI Bank · Prevention</div>
         </div>
       </div>
 
@@ -55,7 +56,16 @@ export function AppNav() {
             All figures generated. No real customer data or PII.
           </p>
         </div>
-        <p className="mt-3 text-[10px] text-text-muted">IDBI Innovate 2026 · Track 4</p>
+        <div className="mt-3 flex items-center justify-between gap-2">
+          <Image
+            src="/idbi-logo-tight.png"
+            alt="IDBI Bank"
+            width={92}
+            height={19}
+            className="h-auto w-[92px] rounded-sm"
+          />
+          <span className="text-[10px] text-text-muted">Track 4</span>
+        </div>
       </div>
     </aside>
   );

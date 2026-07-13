@@ -6,14 +6,16 @@
     "references": [
       "User direction: 'Risk Console — dark, IDBI-green accent' (approved 2026-07-13)",
       "Medical/vitals metaphor: hospital-monitor aesthetic where green=healthy, amber=watch, red=stress must read instantly on portfolio heatmaps",
-      "IDBI Bank brand green (#00A651) as the primary/brand accent",
-      "Placeholder logo + illustrations pending real IDBI brand assets from Pavan"
+      "REAL IDBI Bank brand colours sampled from official logo (apps/IDBI-Bank-logo.png): green #008D62, orange #FB5C00",
+      "IDBI emblem + wordmark used in-app (public/idbi-emblem.png, public/idbi-logo.png)"
     ]
   },
   "colors": {
-    "primary": "#00A651",
-    "primaryHover": "#00BC5C",
+    "primary": "#008D62",
+    "primaryHover": "#00A978",
     "primaryForeground": "#04140B",
+    "accent": "#FB5C00",
+    "accentForeground": "#1A0A00",
     "background": "#0A0F1C",
     "surface": "#131B2E",
     "surfaceHover": "#1B2540",

@@ -14,6 +14,8 @@ const config: Config = {
         primary: "var(--color-primary)",
         "primary-hover": "var(--color-primary-hover)",
         "primary-foreground": "var(--color-primary-foreground)",
+        accent: "var(--color-accent)",
+        "accent-foreground": "var(--color-accent-foreground)",
         "text-primary": "var(--color-text-primary)",
         "text-muted": "var(--color-text-muted)",
         success: "var(--color-success)",

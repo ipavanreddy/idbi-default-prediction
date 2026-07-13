@@ -9,10 +9,12 @@
   NEVER hardcode hex in a component.
 */
 :root {
-  /* base palette */
-  --color-primary: #00a651;
-  --color-primary-hover: #00bc5c;
+  /* base palette — IDBI brand: green #008D62, orange #FB5C00 (sampled from logo) */
+  --color-primary: #008d62;
+  --color-primary-hover: #00a978;
   --color-primary-foreground: #04140b;
+  --color-accent: #fb5c00;
+  --color-accent-foreground: #1a0a00;
   --color-background: #0a0f1c;
   --color-surface: #131b2e;
   --color-surface-hover: #1b2540;
@@ -44,7 +46,7 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.45);
-  --shadow-glow: 0 0 0 1px rgba(0, 166, 81, 0.35), 0 0 24px rgba(0, 166, 81, 0.15);
+  --shadow-glow: 0 0 0 1px rgba(0, 141, 98, 0.4), 0 0 24px rgba(0, 141, 98, 0.18);
 }
 
 @layer base {
