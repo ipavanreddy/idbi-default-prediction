@@ -2,77 +2,47 @@
   "generatedOn": "2026-07-13",
   "accountsShown": 260,
   "modelTrainedOn": 10000,
-  "totalExposure": 922464089,
-  "atRiskExposure": 193686716,
-  "watchlistCount": 43,
-  "stressCount": 43,
+  "totalExposure": 460915995,
+  "atRiskExposure": 195490560,
+  "watchlistCount": 63,
+  "stressCount": 51,
   "preventableCount": 46,
-  "avgPreventionLeadMonths": 8.6,
-  "preventableExposure": 218865999,
-  "avgHealthScore": 79.9,
-  "medianLeadTimeMonths": 9.0,
-  "guardianRecall": 0.7593,
-  "auc": 0.8618,
+  "avgPreventionLeadMonths": 9.5,
+  "preventableExposure": 125372245,
+  "avgHealthScore": 74.1,
+  "medianLeadTimeMonths": 8.0,
+  "guardianRecall": 0.7431,
+  "auc": 0.9328,
   "sectorBreakdown": [
     {
-      "sector": "Hospitality",
-      "count": 22,
-      "avgPd": 0.2573,
-      "watch": 5
+      "sector": "Home Loan",
+      "count": 70,
+      "avgPd": 0.3822,
+      "watch": 32
     },
     {
-      "sector": "Auto Components",
-      "count": 25,
-      "avgPd": 0.2506,
-      "watch": 6
+      "sector": "Auto Loan",
+      "count": 41,
+      "avgPd": 0.233,
+      "watch": 9
     },
     {
-      "sector": "Construction Materials",
-      "count": 26,
-      "avgPd": 0.2409,
-      "watch": 6
+      "sector": "Personal Loan",
+      "count": 43,
+      "avgPd": 0.1797,
+      "watch": 9
     },
     {
-      "sector": "Engineering Goods",
-      "count": 32,
-      "avgPd": 0.2148,
-      "watch": 6
+      "sector": "Education Loan",
+      "count": 66,
+      "avgPd": 0.158,
+      "watch": 9
     },
     {
-      "sector": "Agri Processing",
-      "count": 36,
-      "avgPd": 0.1979,
-      "watch": 6
-    },
-    {
-      "sector": "Textiles",
-      "count": 26,
-      "avgPd": 0.1745,
+      "sector": "Two-Wheeler Loan",
+      "count": 40,
+      "avgPd": 0.1176,
       "watch": 4
-    },
-    {
-      "sector": "Logistics",
-      "count": 26,
-      "avgPd": 0.1591,
-      "watch": 4
-    },
-    {
-      "sector": "Electronics Trading",
-      "count": 19,
-      "avgPd": 0.141,
-      "watch": 2
-    },
-    {
-      "sector": "Pharma & Chemicals",
-      "count": 17,
-      "avgPd": 0.127,
-      "watch": 2
-    },
-    {
-      "sector": "Food Processing",
-      "count": 31,
-      "avgPd": 0.077,
-      "watch": 2
     }
   ]
 }

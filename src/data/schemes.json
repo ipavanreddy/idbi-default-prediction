@@ -1,86 +1,98 @@
 [
   {
-    "id": "eclgs",
-    "name": "Emergency Credit Line Guarantee (ECLGS-style)",
-    "agency": "NCGTC / MoF",
-    "type": "Liquidity",
-    "description": "Additional collateral-free working-capital line, 100% guaranteed, to bridge a temporary liquidity gap and avoid an EMI slip.",
-    "benefitLine": "Up to 30% of outstanding as an add-on WC line",
+    "id": "restructure",
+    "name": "RBI Retail Loan Restructuring",
+    "agency": "Bank \u00b7 RBI framework",
+    "type": "Restructure",
+    "description": "One-time EMI restructuring \u2014 tenor extension, step-down EMI or short moratorium \u2014 keeping the loan standard while the household recovers.",
+    "benefitLine": "Lower EMI / moratorium up to 24 months, no NPA tag",
     "eligibility": [
-      "Running account in good standing 12m ago",
-      "Outstanding within limit"
+      "Loan standard as of last cycle",
+      "Stress from an identifiable cause"
     ]
   },
   {
-    "id": "cgtmse",
-    "name": "Credit Guarantee Fund (CGTMSE-style)",
-    "agency": "CGTMSE / SIDBI",
-    "type": "Guarantee",
-    "description": "Collateral-free guarantee cover on the credit facility, reducing the need to liquidate assets under stress \u2014 protects thin-vintage borrowers.",
-    "benefitLine": "Guarantee cover up to \u20b95 Cr, collateral-free",
+    "id": "consolidate",
+    "name": "Debt Consolidation Loan",
+    "agency": "Bank",
+    "type": "Refinance",
+    "description": "Fold high-interest credit-card and multiple EMIs into one lower-rate loan \u2014 cuts the monthly outgo immediately.",
+    "benefitLine": "Single EMI, rate cut of 6\u201318% vs cards",
     "eligibility": [
-      "Micro/Small enterprise",
-      "Vintage < 60 months benefits most"
+      "Multiple active dues",
+      "Salary account with the bank"
+    ]
+  },
+  {
+    "id": "epfo",
+    "name": "EPFO Advance Withdrawal",
+    "agency": "EPFO",
+    "type": "Support",
+    "description": "Partial withdrawal from the provident-fund corpus for a genuine financial need \u2014 bridges a temporary gap without new debt.",
+    "benefitLine": "Up to 75% of PF balance, tax-friendly",
+    "eligibility": [
+      "Salaried with active EPF",
+      "Qualifying reason"
+    ]
+  },
+  {
+    "id": "pmay",
+    "name": "PMAY Interest Subsidy (CLSS-style)",
+    "agency": "MoHUA",
+    "type": "Subsidy",
+    "description": "Interest subsidy on a home loan for eligible income groups \u2014 directly lowers the effective EMI on housing debt.",
+    "benefitLine": "Interest subsidy up to \u20b92.67 L",
+    "eligibility": [
+      "Home loan",
+      "Household income within slab"
     ]
   },
   {
     "id": "mudra",
-    "name": "MUDRA / PMMY (Kishore-Tarun)",
-    "agency": "MUDRA / SIDBI",
-    "type": "Refinance",
-    "description": "Refinance for micro units to restructure short-term dues into a manageable tenor; useful for smaller exposures under turnover stress.",
-    "benefitLine": "Refinance up to \u20b910 L (Tarun) at concessional terms",
+    "name": "MUDRA / PMMY for a side venture",
+    "agency": "MUDRA \u00b7 SIDBI",
+    "type": "Income",
+    "description": "Collateral-free micro-loan to formalise a side business (the income-boost the borrower is already capable of) so household income rises.",
+    "benefitLine": "Up to \u20b910 L (Tarun) to seed side income",
     "eligibility": [
-      "Micro unit",
-      "Exposure \u2264 \u20b91 Cr"
+      "Viable micro-business idea",
+      "Udyam / informal enterprise"
     ]
   },
   {
-    "id": "interest_subvention",
-    "name": "MSME Interest Subvention",
-    "agency": "MoMSME",
-    "type": "Subsidy",
-    "description": "2% interest subvention on fresh/incremental credit \u2014 directly eases the EMI burden where a high ROI is the main stressor.",
-    "benefitLine": "2% p.a. interest relief on eligible credit",
+    "id": "skill",
+    "name": "PM Vishwakarma / Skill India",
+    "agency": "MSDE",
+    "type": "Income",
+    "description": "Subsidised certification & toolkit support to upskill \u2014 lifts base earning power and opens freelance avenues.",
+    "benefitLine": "Free certification + stipend, credit linkage",
     "eligibility": [
-      "Udyam-registered",
-      "GST-compliant"
+      "Working professional / artisan",
+      "Enrolment in eligible course"
     ]
   },
   {
-    "id": "cgssd",
-    "name": "Distressed Asset Support (CGSSD-style)",
-    "agency": "MoMSME",
-    "type": "Equity/Support",
-    "description": "Sub-debt support for promoters of stressed but viable units, injecting equity-like funds to stabilise operations before the account turns NPA.",
-    "benefitLine": "Promoter sub-debt up to 15% of stake / \u20b975 L",
+    "id": "emi_cover",
+    "name": "EMI Protection / Job-loss Cover",
+    "agency": "Bank \u00b7 Insurer",
+    "type": "Support",
+    "description": "Insurance rider that pays EMIs during job loss or medical emergency \u2014 a safety net that prevents a shock from becoming a default.",
+    "benefitLine": "Covers 3\u20136 EMIs on a trigger event",
     "eligibility": [
-      "Account standard or SMA, viable",
-      "Promoter contribution"
+      "Salaried borrower",
+      "Active loan"
     ]
   },
   {
-    "id": "restructure",
-    "name": "RBI MSME Restructuring Framework",
-    "agency": "Bank (RBI framework)",
-    "type": "Restructure",
-    "description": "One-time restructuring of the facility \u2014 tenor extension / moratorium \u2014 keeping the account standard while cashflows recover.",
-    "benefitLine": "Tenor extension up to 24m, standard asset classification retained",
+    "id": "counselling",
+    "name": "Free Credit Counselling",
+    "agency": "RBI \u00b7 CFL",
+    "type": "Support",
+    "description": "No-cost financial counselling to rebuild a household budget and repayment plan \u2014 arrests weak spending habits early.",
+    "benefitLine": "Personalised budget & debt plan, free",
     "eligibility": [
-      "Viable business",
-      "Stress from identifiable, temporary cause"
-    ]
-  },
-  {
-    "id": "tReDS",
-    "name": "TReDS Receivables Discounting",
-    "agency": "RXIL / TReDS",
-    "type": "Liquidity",
-    "description": "Discount pending invoices on a TReDS platform to unlock working capital tied up in receivables \u2014 fixes inflow-timing stress without new debt.",
-    "benefitLine": "Unlock 80-90% of approved invoice value in 24-48h",
-    "eligibility": [
-      "B2B receivables from rated buyers",
-      "Onboarded on TReDS"
+      "Any borrower",
+      "Voluntary"
     ]
   }
 ]

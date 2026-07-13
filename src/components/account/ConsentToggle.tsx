@@ -5,7 +5,7 @@ import { ShieldCheck } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /**
- * DPDP-style consent switch for using alternate/behavioural data (GST, UPI, AA).
+ * DPDP-style consent switch for using alternate/behavioural data (cards, UPI, PAN, AA).
  * Cheap compliance touch that scores well with bank judges. Synthetic demo state.
  */
 export function ConsentToggle() {
@@ -35,7 +35,7 @@ export function ConsentToggle() {
         </div>
         <p className="mt-1 text-xs text-text-muted">
           {on
-            ? "Borrower has consented (DPDP) to GST / UPI / AA signals for early-warning monitoring."
+            ? "Borrower has consented (DPDP) to cards / UPI / PAN / AA signals for early-warning monitoring."
             : "Consent withdrawn — Guardian falls back to internal bank data only."}
         </p>
       </div>

@@ -1,10 +1,11 @@
 import { notFound } from "next/navigation";
-import { Landmark, ListChecks, MessageSquareText, Sparkles } from "lucide-react";
+import { Landmark, ListChecks, MessageSquareText, Sparkles, Rocket } from "lucide-react";
 import { getAccount } from "@/lib/data-accounts";
 import { Card, CardBody, CardHeader, Meter } from "@/components/ui/primitives";
 import { PriorityBadge } from "@/components/ui/RiskBadge";
 import { CopyButton } from "@/components/account/CopyButton";
 import { ConsentToggle } from "@/components/account/ConsentToggle";
+import { IncomeBoostPlaybook } from "@/components/account/IncomeBoostPlaybook";
 import { formatINR, formatPct } from "@/lib/utils";
 
 export default function RecoveryStudio({ params }: { params: { id: string } }) {
@@ -14,6 +15,21 @@ export default function RecoveryStudio({ params }: { params: { id: string } }) {
   return (
     <div className="grid grid-cols-1 gap-6 xl:grid-cols-3">
       <div className="space-y-6 xl:col-span-2">
+        {/* income-boost playbook — the prevention hero */}
+        <Card>
+          <CardHeader
+            title={
+              <span className="flex items-center gap-2">
+                <Rocket className="h-4 w-4 text-accent" /> Income-Boost Playbook
+              </span>
+            }
+            subtitle="Practical, profile-tailored ways for the borrower to earn more — sized to close their actual monthly gap. Prevention, not collection."
+          />
+          <CardBody>
+            <IncomeBoostPlaybook boost={a.incomeBoost} />
+          </CardBody>
+        </Card>
+
         {/* action plan */}
         <Card>
           <CardHeader

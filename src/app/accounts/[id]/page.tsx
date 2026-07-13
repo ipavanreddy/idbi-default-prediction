@@ -6,6 +6,7 @@ import { Card, CardBody, CardHeader } from "@/components/ui/primitives";
 import { PriorityBadge } from "@/components/ui/RiskBadge";
 import { ReasonCodes } from "@/components/account/ReasonCodes";
 import { HealthTrajectory, VitalsGrid } from "@/components/account/VitalsCharts";
+import { SpendingDonut, IncomeSplit } from "@/components/account/FinancialPanels";
 import { formatINR, formatPct } from "@/lib/utils";
 
 export default function HealthReport({ params }: { params: { id: string } }) {
@@ -41,7 +42,20 @@ export default function HealthReport({ params }: { params: { id: string } }) {
         </Card>
 
         <Card>
-          <CardHeader title="Behavioural vitals" subtitle="24-month conduct across internal, alternate and public signals." />
+          <CardHeader
+            title="Income & spending"
+            subtitle="What the bank normally can't see — full income composition and where the money goes."
+          />
+          <CardBody className="space-y-6">
+            <IncomeSplit income={a.incomeComposition} />
+            <div className="border-t border-border pt-5">
+              <SpendingDonut slices={a.spendingBreakdown} />
+            </div>
+          </CardBody>
+        </Card>
+
+        <Card>
+          <CardHeader title="Behavioural vitals" subtitle="24-month conduct across salary, cards/UPI, savings and consented digital footprint." />
           <CardBody>
             <VitalsGrid timeline={a.timeline} />
           </CardBody>
@@ -85,12 +99,13 @@ export default function HealthReport({ params }: { params: { id: string } }) {
 
             <dl className="space-y-2 text-sm">
               {[
+                ["Loan", a.loan.type],
                 ["Sanction amount", formatINR(a.loan.sanctionAmount)],
-                ["Outstanding", formatINR(a.loan.outstanding)],
                 ["Monthly EMI", formatINR(a.loan.emi)],
+                ["Tenure", `${a.loan.tenureMonths} mo`],
+                ["Monthly income", formatINR(a.borrower.monthlyIncome)],
+                ["Profession", a.borrower.profession],
                 ["Interest rate", `${a.loan.roi.toFixed(2)}%`],
-                ["Vintage", `${a.borrower.vintageMonths} mo`],
-                ["Employees", `${a.borrower.employees}`],
                 ["12-month PD", formatPct(a.pd12m, 1)],
               ].map(([k, v]) => (
                 <div key={k} className="flex justify-between border-b border-border/50 pb-2">

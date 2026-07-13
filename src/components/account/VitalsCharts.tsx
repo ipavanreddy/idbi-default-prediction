@@ -37,21 +37,21 @@ export function VitalsGrid({ timeline }: { timeline: TimelinePoint[] }) {
   const c = useChartColors();
   const data = timeline.map((t) => ({
     month: t.month,
-    utilisation: Math.round(t.utilisation * 100),
-    gstTurnover: t.gstTurnover,
+    emiToIncome: Math.round(t.emiToIncome * 100),
+    discretionaryRatio: Math.round(t.discretionaryRatio * 100),
+    savingsRate: Math.round(t.savingsRate * 100),
+    sideIncome: Math.round(t.sideIncome / 1000),
     emiDayBalance: t.emiDayBalance,
-    creditInflow: t.creditInflow,
-    cashWithdrawal: Math.round(t.cashWithdrawalRatio * 100),
-    sentiment: t.sentiment,
+    footprint: Math.round(t.footprint * 100),
   }));
 
   const panels: { key: string; title: string; color: string; fmt: (v: number) => string }[] = [
-    { key: "utilisation", title: "Limit utilisation", color: c.watch, fmt: (v) => `${v}%` },
-    { key: "gstTurnover", title: "GST turnover (index)", color: c.info, fmt: (v) => `${v}` },
-    { key: "emiDayBalance", title: "EMI-day balance (×EMI)", color: c.healthy, fmt: (v) => `${v}×` },
-    { key: "creditInflow", title: "Credit inflows (index)", color: c.primary, fmt: (v) => `${v}` },
-    { key: "cashWithdrawal", title: "Cash-withdrawal ratio", color: c.elevated, fmt: (v) => `${v}%` },
-    { key: "sentiment", title: "Sector sentiment", color: c.stress, fmt: (v) => `${v}` },
+    { key: "emiToIncome", title: "EMI-to-income ratio", color: c.watch, fmt: (v) => `${v}%` },
+    { key: "discretionaryRatio", title: "Discretionary-spend ratio", color: c.elevated, fmt: (v) => `${v}%` },
+    { key: "savingsRate", title: "Savings rate", color: c.healthy, fmt: (v) => `${v}%` },
+    { key: "sideIncome", title: "Side income (₹ '000/mo)", color: c.primary, fmt: (v) => `₹${v}k` },
+    { key: "emiDayBalance", title: "EMI-date balance (×EMI)", color: c.info, fmt: (v) => `${v}×` },
+    { key: "footprint", title: "Digital-footprint risk", color: c.stress, fmt: (v) => `${v}%` },
   ];
 
   return (

@@ -7,9 +7,9 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swa
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Guardian AI — MSME Default Prevention",
+  title: "Guardian AI — Retail Default Prevention",
   description:
-    "Early Warning System that predicts MSME loan default 12 months ahead and recommends proactive interventions. IDBI Innovate 2026, Track 4.",
+    "Early Warning System that predicts retail loan default 12 months ahead and recommends proactive interventions — income-boost ideas and government schemes. IDBI Innovate 2026, Track 4.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

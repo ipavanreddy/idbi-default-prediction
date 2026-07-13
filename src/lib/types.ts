@@ -26,15 +26,48 @@ export interface PortfolioAccount {
 
 export interface TimelinePoint {
   month: string;
-  utilisation: number;
-  gstTurnover: number;
+  income: number;
+  salary: number;
+  sideIncome: number;
+  essentials: number;
+  discretionary: number;
+  savings: number;
+  savingsRate: number;
+  emiToIncome: number;
   emiDayBalance: number;
-  bouncedMandates: number;
-  creditInflow: number;
-  cashWithdrawalRatio: number;
-  sentiment: number;
+  discretionaryRatio: number;
+  footprint: number;
   pd: number;
   healthScore: number;
+}
+
+export interface SpendingSlice {
+  name: string;
+  amount: number;
+}
+
+export interface IncomeComposition {
+  salary: number;
+  sideIncome: number;
+  total: number;
+  sideDetected: boolean;
+}
+
+export interface IncomeBoostIdea {
+  id: string;
+  category: string;
+  title: string;
+  detail: string;
+  estMonthly: number;
+  effort: string;
+  source: string;
+  closesGap: boolean;
+}
+
+export interface IncomeBoost {
+  monthlyGap: number;
+  coveredByTop: number;
+  ideas: IncomeBoostIdea[];
 }
 
 export interface ReasonCode {
@@ -100,24 +133,28 @@ export interface Advisory {
 export interface AccountDetail extends PortfolioAccount {
   borrower: {
     name: string;
-    sector: string;
-    region: string;
-    vintageMonths: number;
-    employees: number;
-    gstin: string;
-    product: string;
-    roi: number;
+    profession: string;
+    city: string;
+    age: number;
+    employmentType: string;
+    pan: string;
+    monthlyIncome: number;
+    loanType: string;
   };
   loan: {
+    type: string;
     sanctionAmount: number;
     outstanding: number;
     emi: number;
     tenureMonths: number;
-    roi: number;
     monthsOnBook: number;
+    roi: number;
   };
   timeline: TimelinePoint[];
   reasonCodes: ReasonCode[];
+  spendingBreakdown: SpendingSlice[];
+  incomeComposition: IncomeComposition;
+  incomeBoost: IncomeBoost;
   twin: DigitalTwin;
   schemes: MatchedScheme[];
   recommendedActions: RecommendedAction[];

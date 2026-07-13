@@ -5,39 +5,39 @@
     "observedAtMonth": 12,
     "nTrain": 8000,
     "nTest": 2000,
-    "nFeatures": 18,
-    "portfolioDefaultRate": 0.0538,
-    "operatingThreshold": 0.2333
+    "nFeatures": 16,
+    "portfolioDefaultRate": 0.0546,
+    "operatingThreshold": 0.4677
   },
   "headline": {
-    "auc": 0.8618,
-    "prAuc": 0.7828,
+    "auc": 0.9328,
+    "prAuc": 0.7944,
     "recallAtPrecisionBands": [
       {
         "precision": 0.5,
-        "recall": 0.7593,
-        "threshold": 0.1439
+        "recall": 0.7982,
+        "threshold": 0.2794
       },
       {
         "precision": 0.6,
-        "recall": 0.7593,
-        "threshold": 0.1835
+        "recall": 0.7706,
+        "threshold": 0.392
       },
       {
         "precision": 0.7,
-        "recall": 0.7593,
-        "threshold": 0.2333
+        "recall": 0.7431,
+        "threshold": 0.4677
       },
       {
         "precision": 0.8,
-        "recall": 0.7593,
-        "threshold": 0.2999
+        "recall": 0.7064,
+        "threshold": 0.5815
       }
     ],
-    "medianLeadTimeMonths": 9.0,
-    "capturedInTopDecile": 0.7593,
-    "guardianRecall": 0.7593,
-    "guardianPrecision": 0.7009
+    "medianLeadTimeMonths": 8.0,
+    "capturedInTopDecile": 0.7982,
+    "guardianRecall": 0.7431,
+    "guardianPrecision": 0.7043
   },
   "roc": [
     {
@@ -46,171 +46,171 @@
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0093
+      "tpr": 0.0092
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.75
+      "fpr": 0.0005,
+      "tpr": 0.6147
     },
     {
-      "fpr": 0.0037,
-      "tpr": 0.75
+      "fpr": 0.0011,
+      "tpr": 0.633
     },
     {
-      "fpr": 0.1453,
-      "tpr": 0.7593
+      "fpr": 0.0011,
+      "tpr": 0.6422
     },
     {
-      "fpr": 0.1453,
-      "tpr": 0.7685
+      "fpr": 0.0021,
+      "tpr": 0.6514
     },
     {
-      "fpr": 0.1734,
-      "tpr": 0.7685
+      "fpr": 0.0048,
+      "tpr": 0.6606
     },
     {
-      "fpr": 0.1823,
-      "tpr": 0.7778
+      "fpr": 0.0053,
+      "tpr": 0.6881
     },
     {
-      "fpr": 0.1823,
-      "tpr": 0.787
+      "fpr": 0.0074,
+      "tpr": 0.6881
     },
     {
-      "fpr": 0.1876,
-      "tpr": 0.787
+      "fpr": 0.0095,
+      "tpr": 0.6972
     },
     {
-      "fpr": 0.1961,
-      "tpr": 0.7963
+      "fpr": 0.0132,
+      "tpr": 0.7064
     },
     {
-      "fpr": 0.1961,
-      "tpr": 0.8056
+      "fpr": 0.0143,
+      "tpr": 0.7339
     },
     {
-      "fpr": 0.3996,
-      "tpr": 0.8056
+      "fpr": 0.0143,
+      "tpr": 0.7431
     },
     {
-      "fpr": 0.4096,
-      "tpr": 0.8148
+      "fpr": 0.0196,
+      "tpr": 0.7523
     },
     {
-      "fpr": 0.4096,
-      "tpr": 0.8241
+      "fpr": 0.0243,
+      "tpr": 0.7615
     },
     {
-      "fpr": 0.4202,
-      "tpr": 0.8241
+      "fpr": 0.0249,
+      "tpr": 0.7706
     },
     {
-      "fpr": 0.4662,
-      "tpr": 0.8333
+      "fpr": 0.0449,
+      "tpr": 0.7706
     },
     {
-      "fpr": 0.4662,
-      "tpr": 0.8426
+      "fpr": 0.0455,
+      "tpr": 0.7798
     },
     {
-      "fpr": 0.472,
-      "tpr": 0.8426
+      "fpr": 0.0867,
+      "tpr": 0.7982
     },
     {
-      "fpr": 0.5259,
-      "tpr": 0.8519
+      "fpr": 0.0894,
+      "tpr": 0.8073
     },
     {
-      "fpr": 0.5259,
-      "tpr": 0.8611
+      "fpr": 0.0894,
+      "tpr": 0.8165
     },
     {
-      "fpr": 0.5338,
-      "tpr": 0.8611
+      "fpr": 0.0999,
+      "tpr": 0.8257
     },
     {
-      "fpr": 0.5407,
-      "tpr": 0.8704
+      "fpr": 0.1137,
+      "tpr": 0.8349
     },
     {
-      "fpr": 0.5407,
-      "tpr": 0.8796
+      "fpr": 0.1174,
+      "tpr": 0.844
     },
     {
-      "fpr": 0.5719,
-      "tpr": 0.8796
+      "fpr": 0.1571,
+      "tpr": 0.844
     },
     {
-      "fpr": 0.6163,
-      "tpr": 0.8889
+      "fpr": 0.174,
+      "tpr": 0.8532
     },
     {
-      "fpr": 0.6163,
-      "tpr": 0.8981
+      "fpr": 0.1793,
+      "tpr": 0.8624
     },
     {
-      "fpr": 0.6617,
-      "tpr": 0.8981
+      "fpr": 0.2517,
+      "tpr": 0.8716
     },
     {
-      "fpr": 0.6993,
-      "tpr": 0.9074
+      "fpr": 0.2517,
+      "tpr": 0.8807
     },
     {
-      "fpr": 0.6993,
-      "tpr": 0.9167
+      "fpr": 0.2644,
+      "tpr": 0.8899
     },
     {
-      "fpr": 0.7156,
-      "tpr": 0.9167
+      "fpr": 0.2686,
+      "tpr": 0.8991
     },
     {
-      "fpr": 0.7791,
-      "tpr": 0.9259
+      "fpr": 0.2956,
+      "tpr": 0.9083
     },
     {
-      "fpr": 0.7791,
-      "tpr": 0.9352
+      "fpr": 0.3131,
+      "tpr": 0.9083
     },
     {
-      "fpr": 0.7896,
-      "tpr": 0.9352
+      "fpr": 0.3136,
+      "tpr": 0.9174
     },
     {
-      "fpr": 0.8087,
-      "tpr": 0.9444
+      "fpr": 0.4098,
+      "tpr": 0.9266
     },
     {
-      "fpr": 0.8087,
-      "tpr": 0.9537
+      "fpr": 0.4331,
+      "tpr": 0.9358
     },
     {
-      "fpr": 0.8747,
-      "tpr": 0.9537
+      "fpr": 0.4331,
+      "tpr": 0.945
     },
     {
-      "fpr": 0.8811,
-      "tpr": 0.963
+      "fpr": 0.45,
+      "tpr": 0.9541
     },
     {
-      "fpr": 0.8811,
-      "tpr": 0.9722
+      "fpr": 0.4553,
+      "tpr": 0.9633
     },
     {
-      "fpr": 0.9112,
-      "tpr": 0.9722
+      "fpr": 0.4669,
+      "tpr": 0.9725
     },
     {
-      "fpr": 0.9746,
-      "tpr": 0.9815
+      "fpr": 0.4997,
+      "tpr": 0.9725
     },
     {
-      "fpr": 0.9746,
-      "tpr": 0.9907
+      "fpr": 0.6922,
+      "tpr": 0.9817
     },
     {
-      "fpr": 0.9847,
-      "tpr": 0.9907
+      "fpr": 0.8974,
+      "tpr": 0.9908
     },
     {
       "fpr": 1.0,
@@ -223,227 +223,227 @@
       "precision": 1.0
     },
     {
-      "recall": 0.4259,
+      "recall": 0.422,
       "precision": 1.0
     },
     {
-      "recall": 0.7593,
-      "precision": 0.8817
+      "recall": 0.6972,
+      "precision": 0.8172
     },
     {
-      "recall": 0.7593,
-      "precision": 0.5899
+      "recall": 0.7706,
+      "precision": 0.6043
     },
     {
-      "recall": 0.7593,
-      "precision": 0.4409
+      "recall": 0.7982,
+      "precision": 0.4677
     },
     {
-      "recall": 0.7593,
-      "precision": 0.3534
+      "recall": 0.7982,
+      "precision": 0.375
     },
     {
-      "recall": 0.7593,
-      "precision": 0.2939
+      "recall": 0.8257,
+      "precision": 0.3226
     },
     {
-      "recall": 0.7593,
-      "precision": 0.2523
+      "recall": 0.844,
+      "precision": 0.2831
     },
     {
-      "recall": 0.7685,
-      "precision": 0.2231
+      "recall": 0.844,
+      "precision": 0.2473
     },
     {
-      "recall": 0.7778,
-      "precision": 0.201
+      "recall": 0.8532,
+      "precision": 0.2225
     },
     {
-      "recall": 0.8056,
-      "precision": 0.1871
+      "recall": 0.8716,
+      "precision": 0.2043
     },
     {
-      "recall": 0.8056,
+      "recall": 0.8716,
+      "precision": 0.1859
+    },
+    {
+      "recall": 0.8716,
       "precision": 0.1703
     },
     {
-      "recall": 0.8056,
-      "precision": 0.1559
+      "recall": 0.8899,
+      "precision": 0.1606
     },
     {
-      "recall": 0.8056,
-      "precision": 0.144
+      "recall": 0.8991,
+      "precision": 0.1505
     },
     {
-      "recall": 0.8056,
-      "precision": 0.1336
+      "recall": 0.9266,
+      "precision": 0.1449
     },
     {
-      "recall": 0.8056,
-      "precision": 0.1248
+      "recall": 0.9266,
+      "precision": 0.1358
     },
     {
-      "recall": 0.8056,
-      "precision": 0.1169
+      "recall": 0.9266,
+      "precision": 0.1278
     },
     {
-      "recall": 0.8056,
-      "precision": 0.1101
+      "recall": 0.9266,
+      "precision": 0.1207
     },
     {
-      "recall": 0.8056,
-      "precision": 0.1039
+      "recall": 0.9358,
+      "precision": 0.1155
     },
     {
-      "recall": 0.8241,
-      "precision": 0.1008
+      "recall": 0.945,
+      "precision": 0.1108
     },
     {
-      "recall": 0.8333,
-      "precision": 0.0968
+      "recall": 0.9633,
+      "precision": 0.1076
     },
     {
-      "recall": 0.8426,
-      "precision": 0.0932
+      "recall": 0.9725,
+      "precision": 0.1036
     },
     {
-      "recall": 0.8519,
-      "precision": 0.0899
+      "recall": 0.9817,
+      "precision": 0.1001
     },
     {
-      "recall": 0.8519,
-      "precision": 0.0861
+      "recall": 0.9817,
+      "precision": 0.0959
     },
     {
-      "recall": 0.8704,
-      "precision": 0.0842
+      "recall": 0.9817,
+      "precision": 0.0921
     },
     {
-      "recall": 0.8796,
-      "precision": 0.0818
+      "recall": 0.9817,
+      "precision": 0.0885
     },
     {
-      "recall": 0.8889,
+      "recall": 0.9817,
+      "precision": 0.0853
+    },
+    {
+      "recall": 0.9817,
+      "precision": 0.0822
+    },
+    {
+      "recall": 0.9817,
       "precision": 0.0794
     },
     {
-      "recall": 0.8889,
-      "precision": 0.0765
+      "recall": 0.9817,
+      "precision": 0.0767
     },
     {
-      "recall": 0.8981,
-      "precision": 0.0745
+      "recall": 0.9908,
+      "precision": 0.0749
     },
     {
-      "recall": 0.8981,
-      "precision": 0.072
+      "recall": 0.9908,
+      "precision": 0.0726
     },
     {
-      "recall": 0.9074,
-      "precision": 0.0703
+      "recall": 0.9908,
+      "precision": 0.0704
     },
     {
-      "recall": 0.9167,
-      "precision": 0.0687
+      "recall": 0.9908,
+      "precision": 0.0683
     },
     {
-      "recall": 0.9259,
-      "precision": 0.0672
+      "recall": 0.9908,
+      "precision": 0.0664
     },
     {
-      "recall": 0.9259,
-      "precision": 0.0652
+      "recall": 0.9908,
+      "precision": 0.0645
     },
     {
-      "recall": 0.9352,
-      "precision": 0.0639
+      "recall": 0.9908,
+      "precision": 0.0628
     },
     {
-      "recall": 0.9444,
-      "precision": 0.0627
-    },
-    {
-      "recall": 0.9537,
-      "precision": 0.0615
-    },
-    {
-      "recall": 0.9537,
-      "precision": 0.0599
-    },
-    {
-      "recall": 0.963,
-      "precision": 0.0589
-    },
-    {
-      "recall": 0.9722,
-      "precision": 0.0579
-    },
-    {
-      "recall": 0.9815,
-      "precision": 0.057
-    },
-    {
-      "recall": 0.9815,
-      "precision": 0.0556
-    },
-    {
-      "recall": 0.9907,
-      "precision": 0.0548
+      "recall": 0.9908,
+      "precision": 0.0611
     },
     {
       "recall": 1.0,
-      "precision": 0.054
+      "precision": 0.0601
+    },
+    {
+      "recall": 1.0,
+      "precision": 0.0586
+    },
+    {
+      "recall": 1.0,
+      "precision": 0.0572
+    },
+    {
+      "recall": 1.0,
+      "precision": 0.0558
+    },
+    {
+      "recall": 1.0,
+      "precision": 0.0545
     }
   ],
   "calibration": [
     {
-      "meanPredicted": 0.0015,
-      "observed": 0.015,
-      "count": 200
-    },
-    {
-      "meanPredicted": 0.0036,
-      "observed": 0.015,
-      "count": 200
-    },
-    {
-      "meanPredicted": 0.0061,
-      "observed": 0.02,
-      "count": 200
-    },
-    {
-      "meanPredicted": 0.0093,
-      "observed": 0.01,
-      "count": 200
-    },
-    {
-      "meanPredicted": 0.0135,
-      "observed": 0.02,
-      "count": 200
-    },
-    {
-      "meanPredicted": 0.0198,
-      "observed": 0.025,
-      "count": 200
-    },
-    {
-      "meanPredicted": 0.0287,
-      "observed": 0.0,
-      "count": 200
-    },
-    {
-      "meanPredicted": 0.0436,
-      "observed": 0.02,
-      "count": 200
-    },
-    {
-      "meanPredicted": 0.0757,
+      "meanPredicted": 0.0017,
       "observed": 0.005,
       "count": 200
     },
     {
-      "meanPredicted": 0.5294,
-      "observed": 0.41,
+      "meanPredicted": 0.0048,
+      "observed": 0.0,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0083,
+      "observed": 0.005,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0133,
+      "observed": 0.0,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0215,
+      "observed": 0.005,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0331,
+      "observed": 0.025,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0497,
+      "observed": 0.02,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.0796,
+      "observed": 0.02,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.1529,
+      "observed": 0.03,
+      "count": 200
+    },
+    {
+      "meanPredicted": 0.6253,
+      "observed": 0.435,
       "count": 200
     }
   ],
@@ -454,63 +454,63 @@
     },
     {
       "leadMonths": 1,
-      "count": 4
+      "count": 2
     },
     {
       "leadMonths": 2,
-      "count": 3
-    },
-    {
-      "leadMonths": 3,
       "count": 1
     },
     {
+      "leadMonths": 3,
+      "count": 0
+    },
+    {
       "leadMonths": 4,
-      "count": 6
-    },
-    {
-      "leadMonths": 5,
-      "count": 6
-    },
-    {
-      "leadMonths": 6,
       "count": 11
     },
     {
-      "leadMonths": 7,
+      "leadMonths": 5,
+      "count": 12
+    },
+    {
+      "leadMonths": 6,
       "count": 8
     },
     {
+      "leadMonths": 7,
+      "count": 6
+    },
+    {
       "leadMonths": 8,
-      "count": 9
-    },
-    {
-      "leadMonths": 9,
-      "count": 10
-    },
-    {
-      "leadMonths": 10,
-      "count": 9
-    },
-    {
-      "leadMonths": 11,
       "count": 14
     },
     {
+      "leadMonths": 9,
+      "count": 13
+    },
+    {
+      "leadMonths": 10,
+      "count": 7
+    },
+    {
+      "leadMonths": 11,
+      "count": 10
+    },
+    {
       "leadMonths": 12,
-      "count": 5
+      "count": 3
     },
     {
       "leadMonths": 13,
-      "count": 4
+      "count": 7
     },
     {
       "leadMonths": 14,
-      "count": 4
+      "count": 6
     },
     {
       "leadMonths": 15,
-      "count": 7
+      "count": 3
     },
     {
       "leadMonths": 16,
@@ -522,125 +522,115 @@
     }
   ],
   "confusion": {
-    "tp": 82,
-    "fp": 35,
+    "tp": 81,
+    "fp": 34,
     "tn": 1857,
-    "fn": 26
+    "fn": 28
   },
   "featureImportance": [
     {
-      "feature": "gst_change_12m",
-      "label": "GST turnover change (12m)",
-      "importance": 0.2938
+      "feature": "footprint_risk",
+      "label": "Digital-footprint risk",
+      "importance": 0.2668
     },
     {
-      "feature": "cash_withdrawal_trend",
-      "label": "Cash-withdrawal trend",
-      "importance": 0.204
+      "feature": "emi_to_income",
+      "label": "EMI-to-income ratio",
+      "importance": 0.1149
     },
     {
-      "feature": "gst_trend_6m",
-      "label": "GST turnover trend (6m)",
-      "importance": 0.0609
+      "feature": "savings_rate",
+      "label": "Savings rate",
+      "importance": 0.088
     },
     {
-      "feature": "emiday_balance_trend",
-      "label": "EMI-date balance trend",
-      "importance": 0.0439
+      "feature": "discretionary_trend",
+      "label": "Discretionary-spend trend",
+      "importance": 0.0747
     },
     {
-      "feature": "util_trend_6m",
-      "label": "Utilisation creep (6m)",
-      "importance": 0.0404
+      "feature": "emi_day_balance",
+      "label": "EMI-date balance cushion",
+      "importance": 0.0506
     },
     {
-      "feature": "inflow_trend_6m",
-      "label": "Credit-inflow trend",
-      "importance": 0.0366
+      "feature": "balance_trend",
+      "label": "Balance trend",
+      "importance": 0.0462
     },
     {
-      "feature": "sector_risk",
-      "label": "Sector risk",
-      "importance": 0.0348
+      "feature": "tenure_remaining",
+      "label": "Remaining tenure",
+      "importance": 0.0451
     },
     {
-      "feature": "vintage_months",
-      "label": "Business vintage",
-      "importance": 0.0327
+      "feature": "savings_rate_trend",
+      "label": "Savings-rate trend",
+      "importance": 0.0428
+    },
+    {
+      "feature": "loan_to_income",
+      "label": "Loan-to-income leverage",
+      "importance": 0.0428
+    },
+    {
+      "feature": "side_income_trend",
+      "label": "Side-income trend",
+      "importance": 0.0408
+    },
+    {
+      "feature": "age",
+      "label": "Age",
+      "importance": 0.04
     },
     {
       "feature": "roi",
-      "label": "Interest burden (ROI)",
-      "importance": 0.0314
+      "label": "Interest-rate burden",
+      "importance": 0.0385
     },
     {
-      "feature": "emiday_balance",
-      "label": "Balance cushion on EMI date",
-      "importance": 0.0307
+      "feature": "income_volatility",
+      "label": "Income volatility",
+      "importance": 0.0381
     },
     {
-      "feature": "util_current",
-      "label": "Limit utilisation level",
-      "importance": 0.0302
+      "feature": "discretionary_ratio",
+      "label": "Discretionary-spend ratio",
+      "importance": 0.0356
     },
     {
-      "feature": "cash_withdrawal_ratio",
-      "label": "Cash-withdrawal ratio",
-      "importance": 0.0299
+      "feature": "side_income_share",
+      "label": "Side-income share",
+      "importance": 0.0352
     },
     {
-      "feature": "employees",
-      "label": "Workforce size",
-      "importance": 0.0286
-    },
-    {
-      "feature": "sentiment_current",
-      "label": "Sector/news sentiment",
-      "importance": 0.0271
-    },
-    {
-      "feature": "sentiment_min_6m",
-      "label": "Worst sentiment (6m)",
-      "importance": 0.0256
-    },
-    {
-      "feature": "log_sanction",
-      "label": "Exposure size",
-      "importance": 0.0255
-    },
-    {
-      "feature": "bounced_mandates_6m",
-      "label": "Bounced mandates (6m)",
-      "importance": 0.0238
-    },
-    {
-      "feature": "max_dpd_first12",
-      "label": "Early delinquency (DPD)",
+      "feature": "late_payments_12m",
+      "label": "Late EMI payments",
       "importance": 0.0
     }
   ],
   "comparison": {
     "guardian": {
       "name": "Guardian AI (behavioural + XGBoost)",
-      "auc": 0.8618,
-      "recall": 0.7593,
-      "accuracy": 0.9695,
-      "leadTimeMonths": 9.0
+      "auc": 0.9328,
+      "recall": 0.7431,
+      "accuracy": 0.969,
+      "leadTimeMonths": 8.0
     },
     "baseline": {
-      "name": "Traditional scorecard (static data only)",
-      "auc": 0.5624,
-      "recall": 0.0556,
-      "accuracy": 0.898,
+      "name": "Traditional scorecard (bureau + salary only)",
+      "auc": 0.7948,
+      "recall": 0.3211,
+      "accuracy": 0.926,
       "leadTimeMonths": 3
     },
     "naive": {
       "name": "Naive 'predict no default'",
       "auc": 0.5,
       "recall": 0.0,
-      "accuracy": 0.946,
+      "accuracy": 0.9455,
       "leadTimeMonths": 0,
-      "note": "The 16-22% 'accuracy' trap in reverse: this useless model scores 94.6% accuracy yet catches zero defaults. Why we report AUC/recall/lead-time."
+      "note": "The 16-22% 'accuracy' trap in reverse: this useless model scores 94.5% accuracy yet catches zero defaults. Why we report AUC/recall/lead-time."
     }
   }
 }

@@ -7,20 +7,32 @@
 ## What this is
 
 **Guardian AI** is an Early Warning System that reframes default *prediction* as
-default *prevention*. It continuously monitors each MSME loan's financial "vitals",
-predicts default up to 12 months ahead, explains *why* (SHAP reason codes in banker
-language), simulates the borrower's future with a **Digital Twin**, and recommends
-**proactive interventions** — restructuring and matched government schemes — so the
-default never happens. Win-win: the borrower recovers, the bank keeps a performing loan.
+default *prevention*, for **individual / retail borrowers** (personal, auto, home,
+education, two-wheeler loans). From **day one** of the loan it continuously monitors each
+borrower's personal financial "vitals" — income composition (fixed salary **+ detected
+side/freelance income the bank can't otherwise see**), spending by category, savings rate,
+EMI-to-income, balance cushion, and a consented digital-footprint signal — and predicts
+default up to 12 months ahead across the loan's full tenure.
 
-Medical metaphor drives the product: like a preventive health checkup, not a post-mortem.
+It explains *why* (SHAP reason codes in household-finance language), simulates the future
+with a **Digital Twin**, and recommends **practical, proactive interventions**:
+- an **Income-Boost Playbook** — profile-tailored, *doable* ways to earn more (weekend
+  freelancing matched to profession, gig work, monetising assets), sized to the borrower's
+  actual monthly shortfall — this is the headline prevention feature;
+- **matched government/bank schemes** (restructuring, debt consolidation, EPFO advance,
+  PMAY, MUDRA for a side venture, EMI-protection cover);
+- auto-drafted, empathetic borrower advisory.
+
+Win-win: the borrower avoids default (and the fear), the bank keeps a performing loan.
+Medical metaphor drives the product: a preventive health checkup, not a post-mortem.
 
 ## Demo storyline (keep the app always demo-ready along this path)
 
-Command Center (vitals wall + 12-mo watchlist + "preventable defaults" hero) → drill
-into a stressed account → Health Report (root-cause reason codes 9 months before the
-synthetic default) → Digital Twin (simulate: no-action vs restructure vs scheme) →
-Recovery Studio (matched schemes + auto-drafted borrower advisory) → Model Quality
+Command Center (vitals wall + 12-mo watchlist + "preventable defaults" hero) → drill into
+a stressed borrower → Health Report (root-cause reason codes + **income composition showing
+hidden side income** + spending breakdown, flagged months before the synthetic default) →
+Digital Twin (simulate: no-action vs **income-boost** vs restructure vs scheme) → Recovery
+Studio (**Income-Boost Playbook** + matched schemes + auto-drafted advisory) → Model Quality
 (AUC/PR/lead-time, honest "why not accuracy" comparison) → Case Tracker (RM workflow).
 
 ## Stack (approved at kickoff)
@@ -53,12 +65,14 @@ npm run data        # runs model/generate.py then model/train.py
 ```
 Emits `src/data/{portfolio,accounts,metrics,schemes,summary}.json`. Requires Python with
 `xgboost, scikit-learn, pandas, numpy`. Model = XGBoost, 12-month horizon, ~10k synthetic
-loans × 24 months; reason codes via XGBoost native `pred_contribs` (SHAP, no extra dep).
+**individual borrowers** × 24 months of personal-finance conduct; reason codes via XGBoost
+native `pred_contribs` (SHAP, no extra dep). Model files: `generate.py` (data), `schemes.py`
+(retail schemes), `narrative.py` (reason codes + Income-Boost Playbook + advisory), `train.py`.
 
 ## Metrics — stay honest (this is the whole pitch)
 
-Lead with **AUC (~0.86), recall of defaulters (~76% @ 70% precision), median early-warning
-lead time (~9 mo), top-decile capture (~76%)** — NEVER raw accuracy. The deck's killer slide
+Lead with **AUC (~0.93), recall of defaulters (~74% @ 70% precision), median early-warning
+lead time (~8 mo), top-decile capture (~80%)** — NEVER raw accuracy. The deck's killer slide
 is the "accuracy trap": a naive "predict no default" model scores ~94.6% accuracy yet catches
 0 defaults. The incumbent's "16–22% accuracy" is a symptom of the wrong metric, not a weak model.
 
